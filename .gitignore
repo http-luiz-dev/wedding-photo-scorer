@@ -1,0 +1,52 @@
+# Fotos (convidados, noivos e testes)
+/dataset/
+/fotos/
+/referencias/
+/uploads/
+/*.jpg
+/*.jpeg
+/*.png
+/*.heic
+/*.webp
+
+# Modelos
+*.onnx
+*.onnx_data
+*.safetensors
+*.joblib
+*.pt
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# .NET
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+
+# Banco local e logs
+*.db
+*.sqlite3
+*.log
+
+# Editor e sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
